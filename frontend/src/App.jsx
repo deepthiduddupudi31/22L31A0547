@@ -64,7 +64,7 @@ function App() {
         padding: "40px", 
         borderRadius: "12px", 
         boxShadow: "0 4px 15px rgba(0,0,0,0.1)", 
-        width: "500px", 
+        width: "500px",     
         textAlign: "center" 
       }}>
         <h1 style={{ color: "#1976d2", marginBottom: "20px" }}>URL Shortener</h1>
