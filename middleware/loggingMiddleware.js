@@ -7,4 +7,4 @@ export function loggingMiddleware(req, res, next) {
     Log("backend", "error", "handler", "received string, expected bool");
   });
   next();
-}
+}  
